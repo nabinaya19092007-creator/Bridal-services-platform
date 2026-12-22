@@ -1,0 +1,6 @@
+<!DOCTYPE html><html><head><title>Gallery</title>
+<link rel="stylesheet" href="style.css"><script src="script.js"></script></head>
+<body><script>header()</script><section><h2>Portfolio Gallery</h2>
+<div class="grid" id="grid"></div></section><script>footer()</script>
+<script>grid.innerHTML=artists.map(a=>`<div class="card"><img src="${a.img}"><h3>${a.cat}</h3><p>By ${a.name}</p></div>`).join("");</script>
+</body></html>
