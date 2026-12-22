@@ -1,0 +1,13 @@
+<!DOCTYPE html><html><head><title>Dashboard</title>
+<link rel="stylesheet" href="style.css"><script src="script.js"></script></head>
+<body><script>header()</script><section><h2>My Dashboard</h2>
+<div class="grid">
+<div class="card"><h3 id="user">Guest</h3><p>My Profile</p></div>
+<div class="card"><h3>My Bookings</h3><p id="booking">No bookings</p></div>
+<div class="card"><h3>❤️ Wishlist</h3><p id="wish">Empty</p></div>
+</div></section><script>footer()</script>
+<script>
+user.innerText=localStorage.getItem("user")||"Abinaya N";
+booking.innerText=localStorage.getItem("booking")||"No bookings";
+wish.innerText=localStorage.getItem("wishlist")||"Empty";
+</script></body></html>
