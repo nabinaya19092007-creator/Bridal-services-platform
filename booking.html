@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Booking</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+</head>
+<body>
+<script>header()</script>
+
+<section>
+<h2>Book Your Service</h2>
+<div class="form">
+<input id="name" placeholder="Your Name">
+<input id="phone" placeholder="Phone Number">
+
+<select id="artist">
+<option>Priya Sharma - Makeup</option>
+<option>Anitha Rani - Mehndi</option>
+<option>Karthik Studio - Photography</option>
+<option>Divya Lakshmi - Styling</option>
+</select>
+
+<input type="date" id="date">
+<input type="time" id="time">
+
+<select id="package">
+<option>Basic Package</option>
+<option>Premium Package</option>
+<option>Luxury Package</option>
+</select>
+
+<textarea id="notes" placeholder="Special requests"></textarea>
+
+<button onclick="confirmBooking()" style="width:100%">
+Confirm Booking
+</button>
+</div>
+</section>
+
+<script>footer()</script>
+<script>
+function confirmBooking(){
+let name=document.getElementById("name").value;
+let artist=document.getElementById("artist").value;
+let date=document.getElementById("date").value;
+let time=document.getElementById("time").value;
+let pack=document.getElementById("package").value;
+
+if(name==""||date==""){
+alert("Name and Date fill pannunga");
+return;
+}
+
+localStorage.setItem("booking",
+artist+" | "+date+" "+time+" | "+pack+" ✅");
+
+alert("Booking Confirmed ✅");
+location.href="dashboard.html";
+}
+</script>
+</body>
+</html>
