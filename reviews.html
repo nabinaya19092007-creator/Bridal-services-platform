@@ -1,0 +1,11 @@
+<!DOCTYPE html><html><head><title>Reviews</title>
+<link rel="stylesheet" href="style.css"><script src="script.js"></script></head>
+<body><script>header()</script><section><h2>Reviews & Ratings</h2>
+<div class="grid" id="grid">
+<div class="card"><h3>Abinaya</h3><p>⭐⭐⭐⭐⭐</p><p>Best bridal makeup!</p></div>
+<div class="card"><h3>Keerthana</h3><p>⭐⭐⭐⭐⭐</p><p>Mehndi was beautiful.</p></div>
+</div><br><div class="form"><h3>Add Review</h3>
+<input id="name" placeholder="Your Name"><textarea id="text" placeholder="Review"></textarea>
+<button onclick="add()">Submit</button></div></section><script>footer()</script>
+<script>function add(){grid.innerHTML+=`<div class="card"><h3>${name.value}</h3><p>⭐⭐⭐⭐⭐</p><p>${text.value}</p></div>`;alert("Review Added ⭐");}</script>
+</body></html>
