@@ -1,0 +1,12 @@
+<!DOCTYPE html><html><head><title>Login</title>
+<link rel="stylesheet" href="style.css"><script src="script.js"></script></head>
+<body><script>header()</script><section><h2>Login / Register</h2>
+<div class="form">
+<input id="name" placeholder="Full Name">
+<input placeholder="Email">
+<input type="password" placeholder="Password">
+<button onclick="login()" style="width:100%">Login</button>
+</div></section><script>footer()</script>
+<script>function login(){localStorage.setItem("user",name.value||"Abinaya N");
+alert("Login Successful ✅");location.href="dashboard.html";}</script>
+</body></html>
